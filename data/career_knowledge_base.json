@@ -1,0 +1,787 @@
+[
+  {
+    "role_title": "Python Developer",
+    "summary": "Designs, develops, tests, and maintains backend services, automation scripts, data processing pipelines, and APIs using Python and its modern web and tooling ecosystem.",
+    "responsibilities": [
+      "Write clean, modular, well-tested Python applications and RESTful APIs using FastAPI, Django, or Flask.",
+      "Design and optimize relational and NoSQL database schemas, queries, and ORM models.",
+      "Implement unit and integration tests using pytest and automate CI workflows.",
+      "Debug performance bottlenecks, manage dependencies, and package services with Docker.",
+      "Collaborate with frontend, data, and DevOps engineers to ship reliable backend features."
+    ],
+    "core_skills": [
+      "Python",
+      "FastAPI",
+      "Django",
+      "Flask",
+      "SQL",
+      "REST API",
+      "Git",
+      "pytest",
+      "Object-Oriented Programming",
+      "PostgreSQL"
+    ],
+    "preferred_skills": [
+      "Docker",
+      "Redis",
+      "Celery",
+      "Linux",
+      "CI/CD",
+      "Asyncio",
+      "Pydantic",
+      "AWS"
+    ],
+    "experience_level": "Entry-Level to Mid-Level (0-3 years)",
+    "learning_resources": {
+      "fundamentals": [
+        {
+          "title": "Official Python Tutorial & Docs",
+          "provider": "Python Software Foundation",
+          "url": "https://docs.python.org/3/tutorial/",
+          "focus": "Core syntax, data structures, OOP, modules, and standard library"
+        },
+        {
+          "title": "CS50's Introduction to Programming with Python",
+          "provider": "Harvard / edX",
+          "url": "https://cs50.harvard.edu/python/",
+          "focus": "Functions, exceptions, unit testing, file I/O, and clean problem solving"
+        }
+      ],
+      "intermediate": [
+        {
+          "title": "FastAPI Official User Guide",
+          "provider": "Tiangolo / FastAPI",
+          "url": "https://fastapi.tiangolo.com/tutorial/",
+          "focus": "Building typed REST APIs, Pydantic validation, dependency injection, and OpenAPI docs"
+        },
+        {
+          "title": "PostgreSQL Tutorial & SQLAlchemy Docs",
+          "provider": "SQLAlchemy / PostgreSQL",
+          "url": "https://docs.sqlalchemy.org/",
+          "focus": "Relational modeling, joins, indexing, migrations, and ORM patterns"
+        }
+      ],
+      "projects_and_certifications": [
+        {
+          "title": "Project: Task Queue & REST API Microservice with FastAPI, PostgreSQL, pytest & Docker",
+          "provider": "Self-Guided Portfolio Project",
+          "url": "https://testdriven.io/blog/fastapi-docker-traefik/",
+          "focus": "End-to-end backend service with JWT auth, automated tests, and containerized deployment"
+        },
+        {
+          "title": "PCEP / PCAP Certified Associate in Python Programming",
+          "provider": "Python Institute",
+          "url": "https://pythoninstitute.org/pcap",
+          "focus": "Industry-recognized validation of core and intermediate Python engineering skills"
+        }
+      ]
+    }
+  },
+  {
+    "role_title": "Data Analyst",
+    "summary": "Transforms raw structured and semi-structured datasets into actionable business insights through SQL querying, statistical analysis, data cleaning, and interactive dashboards.",
+    "responsibilities": [
+      "Extract, clean, and validate datasets from SQL databases, spreadsheets, and APIs.",
+      "Perform exploratory data analysis (EDA), cohort tracking, and KPI monitoring.",
+      "Design clear, stakeholder-ready dashboards and reports in Power BI, Tableau, or Python.",
+      "Run A/B test evaluations and hypothesis tests to support product and business decisions.",
+      "Document metric definitions and collaborate with business and engineering teams."
+    ],
+    "core_skills": [
+      "SQL",
+      "Python",
+      "Pandas",
+      "Excel",
+      "Data Visualization",
+      "Statistics",
+      "Power BI",
+      "Tableau",
+      "Data Cleaning",
+      "Exploratory Data Analysis"
+    ],
+    "preferred_skills": [
+      "NumPy",
+      "A/B Testing",
+      "Google Analytics",
+      "PostgreSQL",
+      "BigQuery",
+      "Looker",
+      "Jupyter",
+      "Git"
+    ],
+    "experience_level": "Entry-Level to Mid-Level (0-3 years)",
+    "learning_resources": {
+      "fundamentals": [
+        {
+          "title": "SQLBolt Interactive SQL Lessons",
+          "provider": "SQLBolt",
+          "url": "https://sqlbolt.com/",
+          "focus": "SELECT queries, joins, aggregations, window functions, and filtering"
+        },
+        {
+          "title": "Pandas Getting Started Tutorials",
+          "provider": "PyData / Pandas",
+          "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/",
+          "focus": "DataFrames, missing value handling, grouping, and merging datasets"
+        }
+      ],
+      "intermediate": [
+        {
+          "title": "Microsoft Power BI Learning Path",
+          "provider": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/training/powerplatform/power-bi",
+          "focus": "Data modeling, DAX calculations, and executive KPI dashboard design"
+        },
+        {
+          "title": "Practical Statistics & A/B Testing (Khan Academy / StatQuest)",
+          "provider": "Khan Academy",
+          "url": "https://www.khanacademy.org/math/statistics-probability",
+          "focus": "Distributions, confidence intervals, p-values, and experiment design"
+        }
+      ],
+      "projects_and_certifications": [
+        {
+          "title": "Project: E-Commerce Funnel & Cohort Retention Dashboard (SQL + Python + Power BI)",
+          "provider": "Self-Guided Portfolio Project",
+          "url": "https://www.kaggle.com/datasets",
+          "focus": "Clean multi-table sales data, compute churn/LTV metrics, and publish an executive story"
+        },
+        {
+          "title": "Google Data Analytics Professional Certificate / PL-300",
+          "provider": "Coursera / Microsoft",
+          "url": "https://learn.microsoft.com/en-us/credentials/certifications/power-bi-data-analyst-associate/",
+          "focus": "Structured analytics lifecycle and BI reporting credential"
+        }
+      ]
+    }
+  },
+  {
+    "role_title": "AI/ML Engineer",
+    "summary": "Builds, evaluates, and deploys machine learning, deep learning, and generative AI/RAG systems into production applications with reproducible data and model pipelines.",
+    "responsibilities": [
+      "Preprocess data, engineer features, and train supervised/unsupervised ML models.",
+      "Design and evaluate NLP, computer vision, or LLM/RAG pipelines using embeddings and vector databases.",
+      "Track experiments, tune hyperparameters, and validate model fairness, latency, and accuracy.",
+      "Package and serve trained models behind REST APIs using FastAPI, Docker, and cloud services.",
+      "Monitor model drift and iterate on prompt engineering, retrieval quality, and fine-tuning."
+    ],
+    "core_skills": [
+      "Python",
+      "Machine Learning",
+      "Scikit-Learn",
+      "PyTorch",
+      "Deep Learning",
+      "NLP",
+      "Pandas",
+      "NumPy",
+      "SQL",
+      "Git"
+    ],
+    "preferred_skills": [
+      "Transformers",
+      "RAG",
+      "LangChain",
+      "Vector Databases",
+      "FastAPI",
+      "Docker",
+      "MLflow",
+      "TensorFlow",
+      "AWS"
+    ],
+    "experience_level": "Entry-Level to Mid-Level (0-4 years)",
+    "learning_resources": {
+      "fundamentals": [
+        {
+          "title": "Machine Learning Specialization",
+          "provider": "DeepLearning.AI / Andrew Ng",
+          "url": "https://www.coursera.org/specializations/machine-learning-introduction",
+          "focus": "Regression, classification, neural networks, bias-variance tradeoff, and best practices"
+        },
+        {
+          "title": "Scikit-Learn User Guide",
+          "provider": "Scikit-Learn",
+          "url": "https://scikit-learn.org/stable/user_guide.html",
+          "focus": "Pipelines, cross-validation, feature scaling, tree ensembles, and metrics"
+        }
+      ],
+      "intermediate": [
+        {
+          "title": "PyTorch Learn the Basics & Hugging Face NLP Course",
+          "provider": "PyTorch / Hugging Face",
+          "url": "https://huggingface.co/learn/nlp-course",
+          "focus": "Deep neural architectures, Sentence-Transformers, embeddings, and fine-tuning"
+        },
+        {
+          "title": "Building RAG & LLM Applications with Vector Search",
+          "provider": "DeepLearning.AI Short Courses",
+          "url": "https://www.deeplearning.ai/short-courses/",
+          "focus": "Chunking, semantic retrieval, ChromaDB/FAISS, grounding, and evaluation"
+        }
+      ],
+      "projects_and_certifications": [
+        {
+          "title": "Project: Domain-Specific RAG Assistant with Hybrid Retrieval & Evaluation Metrics",
+          "provider": "Self-Guided Portfolio Project",
+          "url": "https://docs.trychroma.com/",
+          "focus": "End-to-end document ingestion, embedding search, LLM grounding, and FastAPI deployment"
+        },
+        {
+          "title": "AWS Certified Machine Learning - Specialty / TensorFlow Developer Prep",
+          "provider": "AWS Training",
+          "url": "https://aws.amazon.com/certification/certified-machine-learning-specialty/",
+          "focus": "Production ML lifecycle, feature engineering, and scalable deployment"
+        }
+      ]
+    }
+  },
+  {
+    "role_title": "Web Developer",
+    "summary": "Creates responsive, accessible, and performant websites and client-side web applications using modern HTML, CSS, JavaScript, and component-based UI frameworks.",
+    "responsibilities": [
+      "Translate UI/UX wireframes into responsive, cross-browser web interfaces.",
+      "Build reusable frontend components and manage client-side state in React or Vue.",
+      "Integrate RESTful or GraphQL APIs and handle authentication, loading, and error states cleanly.",
+      "Optimize Core Web Vitals, bundle sizes, SEO semantics, and WCAG accessibility.",
+      "Write frontend unit and end-to-end tests and collaborate closely with designers."
+    ],
+    "core_skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "TypeScript",
+      "Responsive Design",
+      "Git",
+      "REST API",
+      "Tailwind CSS",
+      "Accessibility"
+    ],
+    "preferred_skills": [
+      "Next.js",
+      "Vue.js",
+      "Node.js",
+      "GraphQL",
+      "Jest",
+      "Playwright",
+      "Figma",
+      "Webpack"
+    ],
+    "experience_level": "Entry-Level (0-2 years)",
+    "learning_resources": {
+      "fundamentals": [
+        {
+          "title": "MDN Web Docs: Learn Web Development",
+          "provider": "Mozilla",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn",
+          "focus": "Semantic HTML5, Flexbox/Grid CSS, DOM manipulation, and modern JavaScript (ES6+)"
+        },
+        {
+          "title": "The Odin Project: Foundations",
+          "provider": "The Odin Project",
+          "url": "https://www.theodinproject.com/",
+          "focus": "Git workflow, CSS layout mastery, and interactive JavaScript projects"
+        }
+      ],
+      "intermediate": [
+        {
+          "title": "React Official Documentation (react.dev)",
+          "provider": "React Team",
+          "url": "https://react.dev/learn",
+          "focus": "Hooks, component composition, state management, and effects"
+        },
+        {
+          "title": "TypeScript Handbook & Web.dev Accessibility Guide",
+          "provider": "Microsoft / Google web.dev",
+          "url": "https://www.typescriptlang.org/docs/handbook/",
+          "focus": "Type-safe frontend engineering, ARIA landmarks, and keyboard navigation"
+        }
+      ],
+      "projects_and_certifications": [
+        {
+          "title": "Project: Interactive Job Board / Portfolio SPA with React, TypeScript & REST API",
+          "provider": "Self-Guided Portfolio Project",
+          "url": "https://web.dev/learn/accessibility",
+          "focus": "Filtering, responsive layout, Lighthouse >95 score, and deployed live URL"
+        },
+        {
+          "title": "Meta Front-End Developer Professional Certificate",
+          "provider": "Coursera / Meta",
+          "url": "https://www.coursera.org/professional-certificates/meta-front-end-developer",
+          "focus": "Structured frontend engineering, React patterns, and UI capstone"
+        }
+      ]
+    }
+  },
+  {
+    "role_title": "Cybersecurity Analyst",
+    "summary": "Protects organizational networks, endpoints, and cloud workloads by monitoring security alerts, investigating incidents, performing vulnerability assessments, and enforcing security controls.",
+    "responsibilities": [
+      "Monitor SIEM dashboards, IDS/IPS logs, and endpoint alerts to triage potential security incidents.",
+      "Conduct vulnerability scans, analyze CVEs, and coordinate remediation with IT and DevOps teams.",
+      "Perform log correlation, phishing analysis, and root-cause incident documentation.",
+      "Assist with security audits, IAM least-privilege reviews, and compliance controls (ISO 27001/NIST).",
+      "Automate threat intelligence enrichment and alert triage scripts using Python or Bash."
+    ],
+    "core_skills": [
+      "Network Security",
+      "Linux",
+      "SIEM",
+      "TCP/IP",
+      "Vulnerability Assessment",
+      "Incident Response",
+      "Python",
+      "Firewalls",
+      "OWASP Top 10",
+      "Security Auditing"
+    ],
+    "preferred_skills": [
+      "Wireshark",
+      "Nmap",
+      "Splunk",
+      "Bash",
+      "AWS Security",
+      "Burp Suite",
+      "Active Directory",
+      "MITRE ATT&CK"
+    ],
+    "experience_level": "Entry-Level to Mid-Level (0-3 years)",
+    "learning_resources": {
+      "fundamentals": [
+        {
+          "title": "TryHackMe Pre-Security & SOC Level 1 Path",
+          "provider": "TryHackMe",
+          "url": "https://tryhackme.com/path/outline/soclevel1",
+          "focus": "Networking fundamentals, Linux CLI, traffic analysis, and SOC alert triage"
+        },
+        {
+          "title": "OWASP Top 10 Web Application Security Risks",
+          "provider": "OWASP Foundation",
+          "url": "https://owasp.org/www-project-top-ten/",
+          "focus": "Injection, broken access control, XSS, SSRF, and secure coding mitigations"
+        }
+      ],
+      "intermediate": [
+        {
+          "title": "Blue Team Labs Online & Splunk Free Training",
+          "provider": "Blue Team Labs / Splunk",
+          "url": "https://www.splunk.com/en_us/training/free-courses/overview.html",
+          "focus": "SIEM query writing, log correlation, phishing forensics, and Wireshark packet inspection"
+        },
+        {
+          "title": "NIST Cybersecurity Framework & MITRE ATT&CK Basics",
+          "provider": "NIST / MITRE",
+          "url": "https://attack.mitre.org/",
+          "focus": "Adversary tactics, detection engineering, and incident response playbooks"
+        }
+      ],
+      "projects_and_certifications": [
+        {
+          "title": "Project: Home SOC Lab with Wazuh/Splunk, Kali/Nmap Scans & Incident Playbooks",
+          "provider": "Self-Guided Portfolio Project",
+          "url": "https://documentation.wazuh.com/",
+          "focus": "Capture live simulated attack telemetry, write detection rules, and document incident reports"
+        },
+        {
+          "title": "CompTIA Security+ (SY0-701) / Google Cybersecurity Certificate",
+          "provider": "CompTIA / Google",
+          "url": "https://www.comptia.org/certifications/security",
+          "focus": "Core industry certification for SOC Analyst and Security Analyst roles"
+        }
+      ]
+    }
+  },
+  {
+    "role_title": "Full-Stack Developer",
+    "summary": "Owns end-to-end web application delivery across modern frontend interfaces, backend APIs, databases, authentication, and cloud deployment.",
+    "responsibilities": [
+      "Architect and build responsive frontend UIs in React/Next.js paired with Node.js or Python APIs.",
+      "Design relational and document database schemas, caching layers, and secure auth flows (JWT/OAuth).",
+      "Write end-to-end automated tests and maintain CI/CD pipelines for staging and production.",
+      "Troubleshoot latency, API contracts, CORS, and state synchronization bugs across the stack.",
+      "Deploy containerized full-stack applications to cloud platforms with observability."
+    ],
+    "core_skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Node.js",
+      "Python",
+      "SQL",
+      "REST API",
+      "HTML",
+      "CSS",
+      "Git"
+    ],
+    "preferred_skills": [
+      "Next.js",
+      "PostgreSQL",
+      "MongoDB",
+      "Docker",
+      "FastAPI",
+      "Express.js",
+      "Redis",
+      "AWS",
+      "Tailwind CSS"
+    ],
+    "experience_level": "Entry-Level to Mid-Level (0-3 years)",
+    "learning_resources": {
+      "fundamentals": [
+        {
+          "title": "Full Stack Open",
+          "provider": "University of Helsinki",
+          "url": "https://fullstackopen.com/en/",
+          "focus": "React, Node.js/Express, REST APIs, testing, TypeScript, and relational databases"
+        },
+        {
+          "title": "PostgreSQL & Web Security Basics (MDN)",
+          "provider": "Mozilla / PostgreSQL",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/Security",
+          "focus": "SQL joins, indexing, CORS, CSRF, password hashing, and JWT sessions"
+        }
+      ],
+      "intermediate": [
+        {
+          "title": "Next.js App Router & FastAPI Full-Stack Patterns",
+          "provider": "Vercel / FastAPI",
+          "url": "https://nextjs.org/learn",
+          "focus": "Server/client rendering, API routing, state caching, and typed schemas"
+        },
+        {
+          "title": "Docker for Full-Stack Developers",
+          "provider": "Docker Docs",
+          "url": "https://docs.docker.com/get-started/",
+          "focus": "Multi-container Compose setups linking frontend, API, and Postgres"
+        }
+      ],
+      "projects_and_certifications": [
+        {
+          "title": "Project: Multi-User SaaS Tracker (React/Next.js + FastAPI/Node + PostgreSQL + Docker)",
+          "provider": "Self-Guided Portfolio Project",
+          "url": "https://fullstackopen.com/en/part13",
+          "focus": "Role-based auth, CRUD workflows, automated tests, and cloud deployment"
+        },
+        {
+          "title": "AWS Certified Developer - Associate",
+          "provider": "AWS Training",
+          "url": "https://aws.amazon.com/certification/certified-developer-associate/",
+          "focus": "Serverless, APIs, IAM, and cloud-native full-stack deployment"
+        }
+      ]
+    }
+  },
+  {
+    "role_title": "Cloud/DevOps Engineer",
+    "summary": "Automates cloud infrastructure, CI/CD delivery pipelines, container orchestration, and observability to ensure high availability, security, and developer velocity.",
+    "responsibilities": [
+      "Provision and manage cloud infrastructure as code using Terraform and AWS/Azure/GCP.",
+      "Build reliable CI/CD pipelines (GitHub Actions, GitLab CI, Jenkins) for automated test and release.",
+      "Containerize applications with Docker and orchestrate workloads on Kubernetes.",
+      "Configure monitoring, centralized logging, and alerting (Prometheus, Grafana, CloudWatch).",
+      "Harden IAM policies, network security groups, and secrets management."
+    ],
+    "core_skills": [
+      "Linux",
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "Terraform",
+      "CI/CD",
+      "Git",
+      "Bash",
+      "Python",
+      "Networking"
+    ],
+    "preferred_skills": [
+      "GitHub Actions",
+      "Prometheus",
+      "Grafana",
+      "Ansible",
+      "Azure",
+      "GCP",
+      "Helm",
+      "Nginx",
+      "Security"
+    ],
+    "experience_level": "Entry-Level to Mid-Level (1-4 years)",
+    "learning_resources": {
+      "fundamentals": [
+        {
+          "title": "Linux Journey & Bash Scripting Guide",
+          "provider": "Linux Journey",
+          "url": "https://linuxjourney.com/",
+          "focus": "Processes, permissions, systemd, networking tools, and shell automation"
+        },
+        {
+          "title": "Docker Official Get Started Guide",
+          "provider": "Docker",
+          "url": "https://docs.docker.com/get-started/",
+          "focus": "Dockerfiles, multi-stage builds, volumes, networking, and Docker Compose"
+        }
+      ],
+      "intermediate": [
+        {
+          "title": "HashiCorp Terraform Tutorials & Kubernetes Basics",
+          "provider": "HashiCorp / CNCF",
+          "url": "https://developer.hashicorp.com/terraform/tutorials",
+          "focus": "Infrastructure as Code (IaC), state management, Pods, Deployments, and Services"
+        },
+        {
+          "title": "GitHub Actions CI/CD Documentation",
+          "provider": "GitHub",
+          "url": "https://docs.github.com/en/actions",
+          "focus": "Automated lint/test/build workflows, container registries, and deployment gates"
+        }
+      ],
+      "projects_and_certifications": [
+        {
+          "title": "Project: Cloud Resume Challenge / Terraform + EKS/ECS + GitHub Actions + Prometheus",
+          "provider": "Cloud Resume Challenge",
+          "url": "https://cloudresumechallenge.dev/",
+          "focus": "Provision reproducible cloud stack via IaC with automated CI/CD and metrics dashboard"
+        },
+        {
+          "title": "AWS Certified Solutions Architect - Associate & CKA (Kubernetes)",
+          "provider": "AWS / CNCF",
+          "url": "https://www.cncf.io/certification/cka/",
+          "focus": "Core cloud architecture and Kubernetes cluster administration credentials"
+        }
+      ]
+    }
+  },
+  {
+    "role_title": "Software Engineer",
+    "summary": "Designs and implements scalable, maintainable software systems using strong foundations in data structures, algorithms, system design, testing, and collaborative engineering.",
+    "responsibilities": [
+      "Write clean, well-structured, high-performance production code in Python, Java, C++, or Go.",
+      "Apply data structures, algorithms, and object-oriented/design patterns to solve complex problems.",
+      "Participate in architecture reviews, code reviews, and technical design documentation.",
+      "Build unit/integration test suites and diagnose concurrency, memory, or latency issues.",
+      "Collaborate in Agile sprints to deliver reliable backend or platform features."
+    ],
+    "core_skills": [
+      "Data Structures",
+      "Algorithms",
+      "Python",
+      "Java",
+      "Object-Oriented Programming",
+      "SQL",
+      "Git",
+      "System Design",
+      "Unit Testing",
+      "REST API"
+    ],
+    "preferred_skills": [
+      "C++",
+      "Go",
+      "Docker",
+      "Microservices",
+      "PostgreSQL",
+      "Redis",
+      "Linux",
+      "CI/CD",
+      "Design Patterns"
+    ],
+    "experience_level": "Entry-Level to Mid-Level (0-3 years)",
+    "learning_resources": {
+      "fundamentals": [
+        {
+          "title": "MIT OpenCourseWare: Introduction to Algorithms & CS50",
+          "provider": "MIT / Harvard",
+          "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+          "focus": "Asymptotic complexity, trees, graphs, dynamic programming, and hashing"
+        },
+        {
+          "title": "NeetCode Roadmap & Refactoring Guru Design Patterns",
+          "provider": "NeetCode / Refactoring Guru",
+          "url": "https://refactoring.guru/design-patterns",
+          "focus": "Problem-solving patterns and clean object-oriented architecture"
+        }
+      ],
+      "intermediate": [
+        {
+          "title": "System Design Primer",
+          "provider": "Open Source (GitHub)",
+          "url": "https://github.com/donnemartin/system-design-primer",
+          "focus": "Caching, load balancing, database sharding, queues, and API scalability"
+        },
+        {
+          "title": "Designing Data-Intensive Applications Companion Concepts",
+          "provider": "Martin Kleppmann / MIT Distributed Systems",
+          "url": "https://pdos.csail.mit.edu/6.824/",
+          "focus": "Consistency, replication, fault tolerance, and distributed storage"
+        }
+      ],
+      "projects_and_certifications": [
+        {
+          "title": "Project: Distributed URL Shortener / Rate-Limited Microservice with Benchmarks",
+          "provider": "Self-Guided Portfolio Project",
+          "url": "https://github.com/donnemartin/system-design-primer",
+          "focus": "Clean modular API, Redis caching, load testing, and comprehensive unit/integration tests"
+        },
+        {
+          "title": "Oracle Java SE / AWS Certified Developer Preparation",
+          "provider": "Oracle / AWS",
+          "url": "https://aws.amazon.com/certification/",
+          "focus": "Language mastery and production cloud software engineering practices"
+        }
+      ]
+    }
+  },
+  {
+    "role_title": "Data Engineer",
+    "summary": "Architects, builds, and maintains reliable ETL/ELT data pipelines, data warehouses, and lakehouse workflows that power analytics and machine learning teams.",
+    "responsibilities": [
+      "Develop scalable batch and streaming ingestion pipelines using Python, SQL, and Apache Spark.",
+      "Model analytical data warehouses and dimensional schemas in Snowflake, BigQuery, or PostgreSQL.",
+      "Orchestrate, monitor, and test data workflows with Apache Airflow and dbt.",
+      "Ensure data quality, schema validation, lineage tracking, and pipeline SLA reliability.",
+      "Optimize query partitioning, storage formats (Parquet), and cloud compute costs."
+    ],
+    "core_skills": [
+      "SQL",
+      "Python",
+      "ETL",
+      "Data Modeling",
+      "PostgreSQL",
+      "Apache Spark",
+      "Airflow",
+      "Data Warehousing",
+      "Git",
+      "Linux"
+    ],
+    "preferred_skills": [
+      "dbt",
+      "Kafka",
+      "Snowflake",
+      "BigQuery",
+      "AWS",
+      "Docker",
+      "Parquet",
+      "Pandas",
+      "CI/CD"
+    ],
+    "experience_level": "Entry-Level to Mid-Level (0-3 years)",
+    "learning_resources": {
+      "fundamentals": [
+        {
+          "title": "DataTalksClub Data Engineering Zoomcamp",
+          "provider": "DataTalksClub",
+          "url": "https://github.com/DataTalksClub/data-engineering-zoomcamp",
+          "focus": "Docker, PostgreSQL, cloud storage, ingestion, and analytical SQL"
+        },
+        {
+          "title": "Mode SQL & Window Functions Tutorial",
+          "provider": "Mode Analytics",
+          "url": "https://mode.com/sql-tutorial/",
+          "focus": "CTEs, window functions, query tuning, and analytical transformations"
+        }
+      ],
+      "intermediate": [
+        {
+          "title": "dbt Learn & Apache Airflow Official Tutorial",
+          "provider": "dbt Labs / Apache Airflow",
+          "url": "https://docs.getdbt.com/docs/introduction",
+          "focus": "DAG orchestration, incremental models, data quality tests, and lineage"
+        },
+        {
+          "title": "PySpark Documentation & Dimensional Modeling Basics",
+          "provider": "Apache Spark",
+          "url": "https://spark.apache.org/docs/latest/api/python/",
+          "focus": "Distributed DataFrames, partitioning, Parquet, and star schemas"
+        }
+      ],
+      "projects_and_certifications": [
+        {
+          "title": "Project: Automated NYC Taxi ELT Pipeline (Python + Airflow + dbt + PostgreSQL/BigQuery)",
+          "provider": "Self-Guided Portfolio Project",
+          "url": "https://github.com/DataTalksClub/data-engineering-zoomcamp",
+          "focus": "Scheduled ingestion, automated data quality checks, and analytical mart tables"
+        },
+        {
+          "title": "Google Cloud Professional Data Engineer / Databricks Fundamentals",
+          "provider": "Google Cloud / Databricks",
+          "url": "https://cloud.google.com/learn/certification/data-engineer",
+          "focus": "Cloud data pipelines, streaming architectures, and warehouse governance"
+        }
+      ]
+    }
+  },
+  {
+    "role_title": "QA / Test Automation Engineer",
+    "summary": "Ensures software reliability and release quality by designing test strategies, building automated UI and API test frameworks, and integrating quality gates into CI/CD.",
+    "responsibilities": [
+      "Design comprehensive test plans covering functional, regression, API, and edge-case scenarios.",
+      "Build maintainable automated UI and API test suites using Playwright, Selenium, Cypress, or pytest.",
+      "Integrate automated test suites into GitHub Actions or Jenkins CI/CD pipelines.",
+      "Perform API contract testing, basic load testing, and defect root-cause reporting.",
+      "Collaborate with developers early in sprints to shift testing left."
+    ],
+    "core_skills": [
+      "Software Testing",
+      "Python",
+      "pytest",
+      "Selenium",
+      "Playwright",
+      "API Testing",
+      "SQL",
+      "Git",
+      "CI/CD",
+      "Bug Tracking"
+    ],
+    "preferred_skills": [
+      "Cypress",
+      "Postman",
+      "JavaScript",
+      "Java",
+      "Docker",
+      "JMeter",
+      "REST API",
+      "Agile"
+    ],
+    "experience_level": "Entry-Level to Mid-Level (0-3 years)",
+    "learning_resources": {
+      "fundamentals": [
+        {
+          "title": "Ministry of Testing & Guru99 Software Testing Basics",
+          "provider": "Ministry of Testing",
+          "url": "https://www.ministryoftesting.com/",
+          "focus": "Test case design, boundary value analysis, equivalence partitioning, and bug reports"
+        },
+        {
+          "title": "pytest Official Documentation",
+          "provider": "pytest",
+          "url": "https://docs.pytest.org/en/stable/",
+          "focus": "Fixtures, parametrization, mocking, and structured Python test suites"
+        }
+      ],
+      "intermediate": [
+        {
+          "title": "Playwright Python & TypeScript Docs",
+          "provider": "Microsoft / Playwright",
+          "url": "https://playwright.dev/python/docs/intro",
+          "focus": "Cross-browser E2E automation, Page Object Model, network interception, and CI traces"
+        },
+        {
+          "title": "Postman API Testing & GitHub Actions Integration",
+          "provider": "Postman",
+          "url": "https://learning.postman.com/",
+          "focus": "Automated REST API assertions, schemas, and CI regression runs"
+        }
+      ],
+      "projects_and_certifications": [
+        {
+          "title": "Project: Full E2E + API Automated Test Suite (Playwright + pytest + GitHub Actions)",
+          "provider": "Self-Guided Portfolio Project",
+          "url": "https://playwright.dev/python/docs/ci-intro",
+          "focus": "Page Object Model architecture, HTML test reports, and automatic PR checks"
+        },
+        {
+          "title": "ISTQB Certified Tester Foundation Level (CTFL)",
+          "provider": "ISTQB",
+          "url": "https://www.istqb.org/certifications/certified-tester-foundation-level",
+          "focus": "Globally recognized QA engineering foundation certification"
+        }
+      ]
+    }
+  }
+]
